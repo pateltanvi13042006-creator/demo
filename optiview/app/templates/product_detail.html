@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ product.name }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Optiview</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/shop/">Shop</a>
+        <a href="/contact/">Contact</a>
+    </nav>
+</header>
+
+<section class="product-detail">
+    <div class="detail-container">
+
+        <img src="{% static product.image %}" alt="{{ product.name }}">
+
+        <div class="detail-info">
+            <h2>{{ product.name }}</h2>
+            <p class="price">₹{{ product.price }}</p>
+
+            <p class="desc">{{ product.description }}</p>
+
+            <p><strong>Category:</strong> {{ product.category }}</p>
+            <p><strong>Sub-Category:</strong> {{ product.subcategory }}</p>
+
+            <button class="btn primary">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    © 2026 Optiview
+</footer>
+
+</body>
+</html>
