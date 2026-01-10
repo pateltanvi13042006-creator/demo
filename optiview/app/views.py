@@ -36,6 +36,7 @@ products = [
 def shop(request):
     return render(request, 'shop.html', {'products': products})
 
+
 def product_detail(request, id):
     product = next(p for p in products if p['id'] == id)
     return render(request, 'product_detail.html', {'product': product})
